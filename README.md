@@ -24,23 +24,6 @@ I have experience with data processing, machine learning, web and mobile develop
 
 I am currently developing a web-based scientific reference search system that uses Sentence-BERT and cosine similarity to identify semantically relevant academic literature from user-provided keywords.
 
-## Experience
-
-### Student Employee, Website and Administrative Support
-**Graduate Program, Faculty of Business and Economics, Universitas Surabaya | Sep 2025 - Aug 2026**
-
-Supporting website and academic journal administration, article publishing, page and content maintenance, documentation, and brochure design for the graduate program.
-
-### AI Data Processing, PKM Research Project
-**Universitas Surabaya | Sep 2025 - Present**
-
-Collecting and cleaning datasets, translating domain concepts into data tasks, and supporting basic exploratory analysis for AI research.
-
-### Teaching Assistant, Mathematics Lecturer Team
-**Universitas Surabaya | Feb 2025 - Jul 2026**
-
-Supporting tutorials, preparing guided problem-solving activities, and evaluating assignments and quizzes.
-
 ## Technical Skills
 
 ### Programming Languages
