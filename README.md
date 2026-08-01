@@ -4,7 +4,7 @@
 
 ### Applied AI and Data Science Student
 
-Informatics Engineering undergraduate at Universitas Surabaya with interests in artificial intelligence, data science, and software development.
+An Informatics Engineering undergraduate at Universitas Surabaya with interests in artificial intelligence, data science, and software development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viviansiscamaria/)
 [![Email](https://img.shields.io/badge/Email-Contact-6B7280?style=flat-square&logo=gmail&logoColor=white)](mailto:viviansiscamaria01@gmail.com)
@@ -16,7 +16,7 @@ Informatics Engineering undergraduate at Universitas Surabaya with interests in 
 
 ## About Me
 
-I am an Informatics Engineering undergraduate specializing in Data Science and Artificial Intelligence at Universitas Surabaya. I am interested in applying artificial intelligence and data-driven approaches to practical problems, while continuing to develop my skills through research, academic activities, and software projects.
+I am an Informatics Engineering undergraduate specializing in Data Science and Artificial Intelligence at Universitas Surabaya. I am interested in applying artificial intelligence and data-driven approaches to practical problems while continuing to develop my skills through research, academic activities, and software projects.
 
 I have experience with data processing, machine learning, web and mobile development, academic administration, and visual communication. I enjoy learning through hands-on work and collaborating in structured, detail-oriented environments.
 
@@ -38,7 +38,7 @@ I am currently developing a web-based scientific reference search system that us
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Web and Application Development
+### Frameworks and Development
 
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
@@ -47,7 +47,6 @@ I am currently developing a web-based scientific reference search system that us
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 
 ### Data Science and Machine Learning
@@ -58,16 +57,21 @@ I am currently developing a web-based scientific reference search system that us
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 ![Minitab](https://img.shields.io/badge/Minitab-18A999?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827)
 
-### Databases, Tools, and Platforms
+### Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+### Tools and Platforms
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
 ![Parrot OS](https://img.shields.io/badge/Parrot_OS-15E0ED?style=flat-square&logo=parrotsecurity&logoColor=111827)
 ![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=flat-square&logo=windowsterminal&logoColor=white)
@@ -76,17 +80,6 @@ I am currently developing a web-based scientific reference search system that us
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
-### Additional Exposure
-
-- Cisco Packet Tracer and coursework or certification activities through Cisco Networking Academy
-- Huawei certification activities
-- Online learning and certification through Coursera
-- Basic exploration of Microsoft Power BI
-
 ## Contact
 
-I am open to connecting with others interested in artificial intelligence, data science, research technology, and software development.
-
-- LinkedIn: [viviansiscamaria](https://www.linkedin.com/in/viviansiscamaria/)
-- Email: [viviansiscamaria01@gmail.com](mailto:viviansiscamaria01@gmail.com)
-- Instagram: [viviansm__](https://www.instagram.com/viviansm__/)
+I am open to connecting with others interested in artificial intelligence, data science, research technology, and software development. Feel free to reach out through the links above.
