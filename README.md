@@ -6,7 +6,6 @@
 
 An Informatics Engineering undergraduate at Universitas Surabaya with interests in artificial intelligence, data science, and software development.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viviansiscamaria/)
 [![Email](https://img.shields.io/badge/Email-Contact-6B7280?style=flat-square&logo=gmail&logoColor=white)](mailto:viviansiscamaria01@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-viviansm__-8B5CF6?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/viviansm__/)
 
